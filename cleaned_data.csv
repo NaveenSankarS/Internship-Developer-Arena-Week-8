@@ -1,0 +1,501 @@
+CustomerID,Gender,Age,Tenure,MonthlyCharges,ContractType,PaymentMethod,Churn
+CUST1000,Male,38,63,28.67,Two year,Electronic Check,No
+CUST1001,Female,49,52,115.82,Two year,Electronic Check,Yes
+CUST1002,Male,40,38,95.84,Two year,Electronic Check,No
+CUST1003,Male,50,30,83.89,Month-to-month,Mailed Check,Yes
+CUST1004,Male,20,51,95.9,Month-to-month,Bank Transfer,No
+CUST1005,Female,35,5,92.41,One year,Mailed Check,Yes
+CUST1006,Male,42,29,83.72,Month-to-month,Bank Transfer,No
+CUST1007,Male,59,4,118.06,Month-to-month,Mailed Check,Yes
+CUST1008,Male,48,10,110.34,Month-to-month,Mailed Check,No
+CUST1009,Female,20,56,84.67,One year,Bank Transfer,No
+CUST1010,Male,57,17,89.32,One year,Electronic Check,Yes
+CUST1011,Male,63,17,25.16,One year,Bank Transfer,No
+CUST1012,Male,41,69,86.99,One year,Credit Card,Yes
+CUST1013,Male,67,34,24.42,Two year,Credit Card,Yes
+CUST1014,Female,49,6,78.83,Month-to-month,Bank Transfer,No
+CUST1015,Male,64,53,119.94,Two year,Mailed Check,No
+CUST1016,Female,39,66,75.58,Month-to-month,Credit Card,No
+CUST1017,Female,40,43,67.32,Two year,Credit Card,No
+CUST1018,Female,19,23,51.29,One year,Mailed Check,No
+CUST1019,Male,44,55,32.05,Month-to-month,Mailed Check,Yes
+CUST1020,Female,59,16,93.1,Month-to-month,Electronic Check,Yes
+CUST1021,Male,19,8,39.26,Month-to-month,Mailed Check,No
+CUST1022,Female,43,4,31.53,Month-to-month,Bank Transfer,No
+CUST1023,Female,34,4,62.18,Month-to-month,Bank Transfer,Yes
+CUST1024,Female,57,56,99.53,One year,Electronic Check,Yes
+CUST1025,Female,50,25,94.51,One year,Credit Card,No
+CUST1026,Female,26,67,25.49,One year,Credit Card,No
+CUST1027,Female,60,67,65.51,Two year,Mailed Check,Yes
+CUST1028,Female,65,27,72.24,One year,Bank Transfer,No
+CUST1029,Female,56,32,84.45,One year,Credit Card,No
+CUST1030,Male,46,50,85.02,Month-to-month,Electronic Check,Yes
+CUST1031,Male,59,61,56.47,One year,Electronic Check,Yes
+CUST1032,Female,43,51,76.07,Month-to-month,Bank Transfer,No
+CUST1033,Female,52,19,68.11,Two year,Electronic Check,No
+CUST1034,Female,67,21,108.5,Two year,Electronic Check,Yes
+CUST1035,Male,42,5,73.03,One year,Bank Transfer,No
+CUST1036,Female,41,42,64.1,Month-to-month,Mailed Check,No
+CUST1037,Male,30,61,60.45,Two year,Mailed Check,No
+CUST1038,Male,24,22,77.24,One year,Electronic Check,No
+CUST1039,Male,53,21,100.4,Month-to-month,Mailed Check,No
+CUST1040,Male,62,70,73.84,Month-to-month,Mailed Check,No
+CUST1041,Male,37,1,86.17,One year,Electronic Check,No
+CUST1042,Female,18,5,93.79,Month-to-month,Mailed Check,No
+CUST1043,Female,25,12,72.02,Two year,Electronic Check,No
+CUST1044,Female,63,46,62.68,Month-to-month,Credit Card,No
+CUST1045,Female,33,34,107.67,Month-to-month,Bank Transfer,Yes
+CUST1046,Female,31,49,61.75,Two year,Bank Transfer,No
+CUST1047,Male,29,45,66.19,Month-to-month,Mailed Check,No
+CUST1048,Female,68,27,119.03,One year,Mailed Check,No
+CUST1049,Female,40,26,20.02,Month-to-month,Mailed Check,No
+CUST1050,Male,32,47,38.55,Month-to-month,Bank Transfer,No
+CUST1051,Female,45,56,58.4,One year,Credit Card,Yes
+CUST1052,Male,51,63,113.26,One year,Credit Card,No
+CUST1053,Female,19,48,27.0,One year,Bank Transfer,Yes
+CUST1054,Male,49,61,20.95,One year,Credit Card,Yes
+CUST1055,Female,40,26,25.27,One year,Bank Transfer,No
+CUST1056,Female,39,36,28.85,Month-to-month,Credit Card,No
+CUST1057,Male,68,1,23.76,Month-to-month,Electronic Check,No
+CUST1058,Male,42,8,67.98,Two year,Electronic Check,No
+CUST1059,Male,39,52,78.08,One year,Bank Transfer,No
+CUST1060,Male,39,47,47.17,One year,Credit Card,No
+CUST1061,Male,66,56,59.83,Month-to-month,Mailed Check,Yes
+CUST1062,Male,69,14,29.17,Month-to-month,Credit Card,No
+CUST1063,Male,59,28,53.64,One year,Electronic Check,Yes
+CUST1064,Male,23,2,72.25,Two year,Electronic Check,No
+CUST1065,Female,32,26,93.23,One year,Credit Card,No
+CUST1066,Female,60,14,20.33,Two year,Credit Card,Yes
+CUST1067,Male,54,59,66.73,One year,Mailed Check,No
+CUST1068,Female,50,56,49.7,Month-to-month,Mailed Check,No
+CUST1069,Female,25,7,105.28,Month-to-month,Credit Card,No
+CUST1070,Female,61,3,91.56,Month-to-month,Credit Card,No
+CUST1071,Female,61,23,78.91,Month-to-month,Credit Card,Yes
+CUST1072,Male,22,18,47.73,Two year,Credit Card,No
+CUST1073,Female,56,38,111.03,Month-to-month,Bank Transfer,No
+CUST1074,Male,21,15,24.51,One year,Credit Card,No
+CUST1075,Female,23,64,30.95,Month-to-month,Mailed Check,No
+CUST1076,Female,62,28,59.16,Month-to-month,Electronic Check,No
+CUST1077,Female,49,39,32.44,Month-to-month,Bank Transfer,No
+CUST1078,Male,69,57,115.64,Month-to-month,Credit Card,Yes
+CUST1079,Female,47,17,99.8,One year,Electronic Check,No
+CUST1080,Male,64,44,45.9,Month-to-month,Bank Transfer,No
+CUST1081,Female,52,25,78.86,One year,Electronic Check,Yes
+CUST1082,Male,57,17,118.23,Month-to-month,Credit Card,No
+CUST1083,Female,69,13,108.42,Month-to-month,Credit Card,Yes
+CUST1084,Male,33,25,80.08,Month-to-month,Mailed Check,No
+CUST1085,Male,30,68,110.37,One year,Credit Card,No
+CUST1086,Female,67,10,118.92,One year,Credit Card,No
+CUST1087,Male,59,67,94.34,Month-to-month,Bank Transfer,Yes
+CUST1088,Female,47,18,26.5,Month-to-month,Mailed Check,No
+CUST1089,Female,36,34,60.16,One year,Bank Transfer,No
+CUST1090,Female,34,8,103.78,Month-to-month,Electronic Check,No
+CUST1091,Female,36,40,43.06,Month-to-month,Credit Card,No
+CUST1092,Female,45,42,103.06,Two year,Electronic Check,No
+CUST1093,Female,43,41,32.03,One year,Bank Transfer,No
+CUST1094,Female,54,6,24.69,Month-to-month,Credit Card,No
+CUST1095,Female,43,52,58.41,Two year,Credit Card,No
+CUST1096,Female,40,26,23.67,One year,Bank Transfer,No
+CUST1097,Female,26,64,115.73,Month-to-month,Bank Transfer,No
+CUST1098,Female,29,59,102.62,One year,Bank Transfer,No
+CUST1099,Male,18,56,100.08,One year,Bank Transfer,No
+CUST1100,Male,18,59,82.98,Month-to-month,Bank Transfer,Yes
+CUST1101,Female,64,70,41.63,Month-to-month,Credit Card,Yes
+CUST1102,Female,51,33,71.83,Month-to-month,Bank Transfer,Yes
+CUST1103,Female,49,53,79.73,One year,Credit Card,Yes
+CUST1104,Female,65,22,72.5,Month-to-month,Credit Card,No
+CUST1105,Female,42,21,46.02,Two year,Bank Transfer,No
+CUST1106,Female,57,70,71.52,One year,Bank Transfer,No
+CUST1107,Female,62,70,69.12,Month-to-month,Mailed Check,No
+CUST1108,Female,18,4,119.63,One year,Credit Card,No
+CUST1109,Male,33,62,109.74,Month-to-month,Bank Transfer,No
+CUST1110,Female,56,62,66.34,One year,Bank Transfer,No
+CUST1111,Male,22,24,82.29,One year,Bank Transfer,No
+CUST1112,Female,39,55,94.79,Month-to-month,Mailed Check,No
+CUST1113,Female,46,9,23.49,Month-to-month,Mailed Check,Yes
+CUST1114,Male,20,3,109.49,Month-to-month,Electronic Check,No
+CUST1115,Female,29,31,106.01,Month-to-month,Credit Card,No
+CUST1116,Male,43,40,65.74,Month-to-month,Electronic Check,No
+CUST1117,Female,33,36,59.12,Month-to-month,Bank Transfer,Yes
+CUST1118,Female,68,24,47.3,Two year,Mailed Check,No
+CUST1119,Male,54,6,67.67,Month-to-month,Mailed Check,No
+CUST1120,Female,39,66,24.44,Month-to-month,Electronic Check,Yes
+CUST1121,Male,46,4,105.22,One year,Mailed Check,No
+CUST1122,Female,31,6,23.54,Month-to-month,Bank Transfer,No
+CUST1123,Male,45,51,52.91,Two year,Mailed Check,No
+CUST1124,Male,22,62,113.16,One year,Electronic Check,Yes
+CUST1125,Female,64,57,93.52,One year,Bank Transfer,No
+CUST1126,Female,66,66,48.14,Month-to-month,Electronic Check,No
+CUST1127,Male,47,8,45.26,Month-to-month,Mailed Check,No
+CUST1128,Female,63,26,20.51,Month-to-month,Electronic Check,Yes
+CUST1129,Female,69,51,89.57,Two year,Electronic Check,No
+CUST1130,Female,22,45,24.88,Month-to-month,Credit Card,No
+CUST1131,Male,29,44,73.26,Month-to-month,Mailed Check,No
+CUST1132,Male,33,5,116.21,Two year,Mailed Check,No
+CUST1133,Male,43,70,30.95,Month-to-month,Electronic Check,Yes
+CUST1134,Male,43,26,109.45,Month-to-month,Credit Card,No
+CUST1135,Male,65,68,119.15,Month-to-month,Mailed Check,Yes
+CUST1136,Male,38,19,26.15,Two year,Bank Transfer,No
+CUST1137,Male,56,20,108.29,Month-to-month,Electronic Check,Yes
+CUST1138,Male,53,12,71.61,One year,Mailed Check,No
+CUST1139,Male,50,47,110.65,One year,Bank Transfer,No
+CUST1140,Female,47,1,77.13,Month-to-month,Mailed Check,No
+CUST1141,Male,54,14,86.21,One year,Bank Transfer,Yes
+CUST1142,Female,40,64,74.38,Month-to-month,Electronic Check,No
+CUST1143,Female,27,38,106.45,Month-to-month,Mailed Check,Yes
+CUST1144,Female,22,37,93.39,One year,Mailed Check,No
+CUST1145,Male,53,11,72.13,Two year,Credit Card,No
+CUST1146,Male,51,3,106.82,One year,Electronic Check,No
+CUST1147,Male,69,33,44.53,One year,Bank Transfer,No
+CUST1148,Male,48,6,35.73,Month-to-month,Mailed Check,No
+CUST1149,Female,27,50,36.04,Month-to-month,Mailed Check,Yes
+CUST1150,Male,36,10,53.4,Month-to-month,Bank Transfer,No
+CUST1151,Male,49,5,43.87,Month-to-month,Electronic Check,No
+CUST1152,Male,18,23,113.01,Month-to-month,Credit Card,No
+CUST1153,Male,22,10,30.58,Month-to-month,Credit Card,Yes
+CUST1154,Male,62,44,89.9,Month-to-month,Mailed Check,No
+CUST1155,Female,21,2,38.92,Month-to-month,Bank Transfer,No
+CUST1156,Male,33,13,108.16,One year,Mailed Check,No
+CUST1157,Female,41,40,116.13,Two year,Bank Transfer,No
+CUST1158,Male,33,2,66.55,Month-to-month,Credit Card,No
+CUST1159,Female,19,65,107.91,Two year,Electronic Check,Yes
+CUST1160,Male,66,63,20.51,Two year,Bank Transfer,Yes
+CUST1161,Male,45,17,101.99,Month-to-month,Credit Card,No
+CUST1162,Female,49,9,42.86,One year,Mailed Check,Yes
+CUST1163,Female,44,15,110.87,One year,Bank Transfer,No
+CUST1164,Female,37,24,20.11,One year,Electronic Check,No
+CUST1165,Male,41,38,75.62,Month-to-month,Mailed Check,Yes
+CUST1166,Female,29,35,95.66,One year,Mailed Check,Yes
+CUST1167,Male,67,49,45.87,Month-to-month,Credit Card,Yes
+CUST1168,Male,52,69,39.31,One year,Bank Transfer,No
+CUST1169,Female,50,62,28.41,One year,Mailed Check,No
+CUST1170,Female,50,60,52.64,One year,Electronic Check,No
+CUST1171,Male,68,50,75.98,One year,Bank Transfer,No
+CUST1172,Male,60,9,31.58,One year,Electronic Check,Yes
+CUST1173,Female,54,34,57.67,Month-to-month,Mailed Check,No
+CUST1174,Female,29,35,20.91,Month-to-month,Electronic Check,Yes
+CUST1175,Female,20,1,101.87,Two year,Credit Card,No
+CUST1176,Male,18,40,32.84,Month-to-month,Electronic Check,No
+CUST1177,Male,50,64,48.33,Month-to-month,Bank Transfer,No
+CUST1178,Male,57,22,21.84,Month-to-month,Electronic Check,No
+CUST1179,Male,27,60,63.22,Month-to-month,Electronic Check,No
+CUST1180,Male,60,64,104.01,Two year,Credit Card,No
+CUST1181,Male,61,72,59.22,One year,Electronic Check,No
+CUST1182,Female,46,11,37.95,Two year,Electronic Check,Yes
+CUST1183,Male,30,14,95.37,One year,Mailed Check,No
+CUST1184,Male,29,60,98.88,Month-to-month,Mailed Check,Yes
+CUST1185,Male,48,30,37.38,Month-to-month,Bank Transfer,Yes
+CUST1186,Female,63,35,97.09,One year,Mailed Check,No
+CUST1187,Male,19,37,114.73,Month-to-month,Mailed Check,No
+CUST1188,Male,68,5,36.64,Two year,Mailed Check,No
+CUST1189,Female,67,26,97.1,Two year,Mailed Check,No
+CUST1190,Male,52,62,90.86,Month-to-month,Credit Card,No
+CUST1191,Male,40,4,67.36,Two year,Mailed Check,Yes
+CUST1192,Male,34,42,25.79,Two year,Credit Card,Yes
+CUST1193,Male,43,18,27.47,One year,Credit Card,No
+CUST1194,Male,25,40,105.24,Month-to-month,Mailed Check,No
+CUST1195,Female,46,72,119.01,Month-to-month,Electronic Check,No
+CUST1196,Female,43,39,87.61,One year,Credit Card,No
+CUST1197,Female,27,14,64.6,Month-to-month,Electronic Check,Yes
+CUST1198,Male,43,32,84.76,Month-to-month,Electronic Check,No
+CUST1199,Male,51,51,79.44,One year,Mailed Check,No
+CUST1200,Male,68,38,58.36,Month-to-month,Bank Transfer,Yes
+CUST1201,Female,58,23,26.56,One year,Mailed Check,No
+CUST1202,Male,24,63,102.15,Two year,Bank Transfer,No
+CUST1203,Male,21,15,57.18,Two year,Bank Transfer,Yes
+CUST1204,Female,67,25,101.88,Month-to-month,Mailed Check,No
+CUST1205,Male,62,17,45.25,Two year,Mailed Check,No
+CUST1206,Female,28,66,20.1,Month-to-month,Bank Transfer,Yes
+CUST1207,Female,46,53,35.89,Month-to-month,Mailed Check,No
+CUST1208,Female,53,51,66.85,One year,Bank Transfer,Yes
+CUST1209,Male,42,39,114.43,Month-to-month,Electronic Check,No
+CUST1210,Male,38,51,30.22,Month-to-month,Mailed Check,No
+CUST1211,Male,53,70,105.42,One year,Electronic Check,No
+CUST1212,Male,27,6,72.7,Month-to-month,Credit Card,No
+CUST1213,Male,54,67,102.59,Month-to-month,Electronic Check,No
+CUST1214,Male,26,7,49.84,Month-to-month,Electronic Check,No
+CUST1215,Male,41,51,103.99,One year,Bank Transfer,No
+CUST1216,Female,52,72,97.28,One year,Electronic Check,Yes
+CUST1217,Male,66,42,43.01,Month-to-month,Mailed Check,No
+CUST1218,Female,52,64,33.13,Month-to-month,Bank Transfer,No
+CUST1219,Male,65,15,106.81,Month-to-month,Credit Card,No
+CUST1220,Male,53,29,116.32,Month-to-month,Mailed Check,Yes
+CUST1221,Male,35,33,23.13,One year,Credit Card,No
+CUST1222,Female,66,27,93.13,Month-to-month,Electronic Check,No
+CUST1223,Female,56,36,110.95,Month-to-month,Mailed Check,No
+CUST1224,Female,49,29,105.74,One year,Mailed Check,No
+CUST1225,Female,41,38,116.45,One year,Credit Card,Yes
+CUST1226,Male,40,57,96.01,One year,Mailed Check,No
+CUST1227,Female,49,27,64.23,Month-to-month,Mailed Check,No
+CUST1228,Male,54,55,51.2,Month-to-month,Mailed Check,Yes
+CUST1229,Male,29,33,52.07,Month-to-month,Electronic Check,No
+CUST1230,Female,66,68,92.44,Month-to-month,Credit Card,No
+CUST1231,Female,30,66,94.58,One year,Mailed Check,Yes
+CUST1232,Female,40,10,40.04,Two year,Bank Transfer,No
+CUST1233,Female,42,5,106.81,One year,Bank Transfer,No
+CUST1234,Female,52,38,91.49,One year,Bank Transfer,No
+CUST1235,Female,58,13,76.28,Month-to-month,Bank Transfer,Yes
+CUST1236,Female,47,31,67.15,One year,Electronic Check,No
+CUST1237,Female,34,47,74.32,Month-to-month,Mailed Check,No
+CUST1238,Male,66,52,35.92,One year,Credit Card,No
+CUST1239,Female,37,56,40.37,Month-to-month,Mailed Check,No
+CUST1240,Female,65,15,29.12,Month-to-month,Electronic Check,No
+CUST1241,Male,42,29,35.37,Month-to-month,Bank Transfer,No
+CUST1242,Female,39,8,65.37,Two year,Electronic Check,No
+CUST1243,Male,30,5,73.04,Month-to-month,Mailed Check,No
+CUST1244,Male,36,29,21.79,Month-to-month,Credit Card,No
+CUST1245,Female,66,47,99.68,Month-to-month,Electronic Check,No
+CUST1246,Male,53,68,49.42,One year,Credit Card,No
+CUST1247,Male,29,45,111.18,One year,Electronic Check,No
+CUST1248,Male,58,2,116.75,One year,Credit Card,No
+CUST1249,Male,36,27,38.55,Month-to-month,Credit Card,No
+CUST1250,Female,29,36,66.21,One year,Bank Transfer,No
+CUST1251,Male,26,36,20.12,Month-to-month,Credit Card,No
+CUST1252,Female,24,26,79.83,Two year,Bank Transfer,No
+CUST1253,Male,45,43,80.73,One year,Mailed Check,No
+CUST1254,Male,31,27,44.75,Month-to-month,Mailed Check,No
+CUST1255,Male,48,69,75.84,Month-to-month,Bank Transfer,Yes
+CUST1256,Male,69,20,42.55,Month-to-month,Bank Transfer,Yes
+CUST1257,Female,36,11,36.08,Month-to-month,Electronic Check,No
+CUST1258,Female,64,38,85.15,Month-to-month,Electronic Check,No
+CUST1259,Male,33,6,52.59,One year,Electronic Check,Yes
+CUST1260,Male,22,72,79.03,Month-to-month,Mailed Check,No
+CUST1261,Female,52,23,63.32,Month-to-month,Electronic Check,Yes
+CUST1262,Male,29,47,118.44,Month-to-month,Credit Card,Yes
+CUST1263,Male,42,46,34.96,Month-to-month,Credit Card,No
+CUST1264,Male,69,12,66.46,Two year,Electronic Check,Yes
+CUST1265,Female,38,13,88.05,Month-to-month,Credit Card,No
+CUST1266,Female,53,62,59.55,One year,Mailed Check,No
+CUST1267,Female,40,60,117.47,Two year,Credit Card,No
+CUST1268,Male,33,43,92.19,One year,Mailed Check,Yes
+CUST1269,Male,56,68,85.7,Two year,Bank Transfer,No
+CUST1270,Female,62,5,95.71,Month-to-month,Bank Transfer,No
+CUST1271,Female,59,37,115.26,Two year,Bank Transfer,No
+CUST1272,Female,56,72,110.78,Month-to-month,Bank Transfer,No
+CUST1273,Female,31,31,92.43,Month-to-month,Credit Card,No
+CUST1274,Male,48,9,94.92,One year,Electronic Check,No
+CUST1275,Female,22,51,34.59,Two year,Credit Card,No
+CUST1276,Male,52,29,30.28,Two year,Mailed Check,No
+CUST1277,Female,40,40,77.09,Month-to-month,Credit Card,No
+CUST1278,Male,46,41,21.84,Month-to-month,Credit Card,No
+CUST1279,Female,60,11,68.24,Two year,Mailed Check,Yes
+CUST1280,Female,28,23,41.03,Month-to-month,Bank Transfer,No
+CUST1281,Female,35,1,54.6,One year,Bank Transfer,Yes
+CUST1282,Female,64,46,97.58,Two year,Bank Transfer,Yes
+CUST1283,Male,29,21,114.12,Month-to-month,Electronic Check,Yes
+CUST1284,Female,26,36,27.24,Month-to-month,Mailed Check,No
+CUST1285,Male,27,54,73.42,Month-to-month,Mailed Check,No
+CUST1286,Male,61,57,108.25,Month-to-month,Credit Card,Yes
+CUST1287,Male,34,1,28.25,Two year,Electronic Check,Yes
+CUST1288,Male,55,63,102.45,Month-to-month,Bank Transfer,No
+CUST1289,Female,24,54,55.78,Two year,Electronic Check,No
+CUST1290,Male,63,55,52.21,Month-to-month,Mailed Check,No
+CUST1291,Male,30,40,117.75,Two year,Mailed Check,No
+CUST1292,Male,57,15,40.09,Month-to-month,Credit Card,No
+CUST1293,Female,59,21,89.32,Month-to-month,Credit Card,Yes
+CUST1294,Female,26,47,102.14,Month-to-month,Mailed Check,No
+CUST1295,Female,67,53,24.12,One year,Bank Transfer,No
+CUST1296,Female,44,9,87.04,One year,Bank Transfer,No
+CUST1297,Male,19,52,115.15,Two year,Electronic Check,No
+CUST1298,Male,22,57,32.42,Month-to-month,Mailed Check,Yes
+CUST1299,Female,46,26,109.62,Month-to-month,Mailed Check,No
+CUST1300,Male,54,41,79.48,One year,Bank Transfer,No
+CUST1301,Male,55,35,81.66,Month-to-month,Bank Transfer,No
+CUST1302,Male,36,63,81.29,Month-to-month,Mailed Check,No
+CUST1303,Female,25,25,49.88,Two year,Credit Card,No
+CUST1304,Female,65,38,113.52,Two year,Mailed Check,Yes
+CUST1305,Male,62,2,114.74,Two year,Mailed Check,Yes
+CUST1306,Female,18,7,82.53,One year,Bank Transfer,No
+CUST1307,Female,39,34,98.34,Month-to-month,Bank Transfer,No
+CUST1308,Female,69,17,81.23,Month-to-month,Credit Card,Yes
+CUST1309,Female,34,43,68.44,One year,Credit Card,No
+CUST1310,Female,24,59,86.08,Two year,Electronic Check,Yes
+CUST1311,Male,42,51,75.3,Month-to-month,Mailed Check,No
+CUST1312,Female,62,54,79.75,Month-to-month,Bank Transfer,Yes
+CUST1313,Male,21,24,98.38,Month-to-month,Credit Card,No
+CUST1314,Male,53,25,68.09,One year,Electronic Check,No
+CUST1315,Female,23,71,24.08,Two year,Electronic Check,Yes
+CUST1316,Male,48,52,36.4,One year,Bank Transfer,No
+CUST1317,Male,36,70,63.86,Month-to-month,Bank Transfer,No
+CUST1318,Male,61,33,92.48,Two year,Electronic Check,No
+CUST1319,Female,56,49,79.33,One year,Credit Card,Yes
+CUST1320,Female,44,29,85.03,Month-to-month,Electronic Check,Yes
+CUST1321,Male,27,63,67.93,Month-to-month,Mailed Check,Yes
+CUST1322,Female,43,22,81.57,Month-to-month,Mailed Check,No
+CUST1323,Female,36,26,52.9,Month-to-month,Bank Transfer,No
+CUST1324,Female,56,28,67.02,Two year,Credit Card,No
+CUST1325,Female,20,49,94.43,Month-to-month,Credit Card,Yes
+CUST1326,Male,62,71,107.18,Two year,Mailed Check,Yes
+CUST1327,Male,30,49,63.37,Month-to-month,Electronic Check,Yes
+CUST1328,Female,67,20,24.37,Month-to-month,Bank Transfer,No
+CUST1329,Female,45,63,36.17,Month-to-month,Electronic Check,No
+CUST1330,Male,37,61,22.09,Month-to-month,Electronic Check,Yes
+CUST1331,Male,45,49,85.33,Month-to-month,Electronic Check,No
+CUST1332,Female,25,71,53.23,Two year,Credit Card,No
+CUST1333,Male,58,1,74.25,One year,Mailed Check,No
+CUST1334,Female,56,13,69.33,One year,Credit Card,No
+CUST1335,Female,18,51,28.15,Month-to-month,Mailed Check,No
+CUST1336,Male,20,56,60.33,Month-to-month,Bank Transfer,No
+CUST1337,Male,30,62,42.06,Month-to-month,Bank Transfer,No
+CUST1338,Female,45,32,61.84,One year,Electronic Check,No
+CUST1339,Female,66,30,40.36,Month-to-month,Mailed Check,Yes
+CUST1340,Male,42,29,104.05,Month-to-month,Mailed Check,No
+CUST1341,Female,50,49,37.42,One year,Mailed Check,No
+CUST1342,Male,55,45,116.08,Month-to-month,Electronic Check,No
+CUST1343,Female,23,30,61.59,Month-to-month,Electronic Check,Yes
+CUST1344,Male,61,16,104.62,Month-to-month,Bank Transfer,No
+CUST1345,Male,62,40,82.88,Two year,Credit Card,No
+CUST1346,Male,49,19,93.54,One year,Mailed Check,No
+CUST1347,Female,62,18,96.77,Month-to-month,Mailed Check,Yes
+CUST1348,Female,64,1,70.48,Month-to-month,Credit Card,No
+CUST1349,Male,38,47,74.33,Two year,Mailed Check,No
+CUST1350,Female,33,66,71.4,One year,Electronic Check,No
+CUST1351,Male,38,38,78.81,Month-to-month,Electronic Check,Yes
+CUST1352,Male,28,51,22.94,Two year,Mailed Check,No
+CUST1353,Female,54,63,59.55,Month-to-month,Electronic Check,Yes
+CUST1354,Female,53,4,80.62,One year,Electronic Check,Yes
+CUST1355,Male,52,1,79.77,One year,Mailed Check,No
+CUST1356,Female,36,8,99.3,Month-to-month,Bank Transfer,No
+CUST1357,Female,37,29,85.5,Two year,Credit Card,No
+CUST1358,Male,35,55,119.21,One year,Electronic Check,No
+CUST1359,Male,64,3,48.39,One year,Bank Transfer,No
+CUST1360,Female,58,32,55.92,Month-to-month,Electronic Check,No
+CUST1361,Male,66,10,58.38,Month-to-month,Electronic Check,No
+CUST1362,Male,31,34,66.58,Month-to-month,Credit Card,No
+CUST1363,Female,32,55,103.6,One year,Electronic Check,Yes
+CUST1364,Male,48,32,43.58,Month-to-month,Credit Card,No
+CUST1365,Male,18,50,97.6,One year,Credit Card,No
+CUST1366,Female,20,7,60.53,One year,Credit Card,Yes
+CUST1367,Female,33,8,80.19,Month-to-month,Bank Transfer,No
+CUST1368,Male,40,65,83.25,One year,Mailed Check,No
+CUST1369,Male,28,57,57.28,Month-to-month,Bank Transfer,No
+CUST1370,Female,29,67,71.26,Two year,Mailed Check,No
+CUST1371,Female,27,59,61.3,Month-to-month,Mailed Check,No
+CUST1372,Female,49,72,26.91,Month-to-month,Credit Card,No
+CUST1373,Female,33,54,63.72,Month-to-month,Electronic Check,No
+CUST1374,Male,25,67,29.74,Month-to-month,Credit Card,No
+CUST1375,Female,55,51,60.5,One year,Electronic Check,No
+CUST1376,Female,29,8,79.29,One year,Mailed Check,Yes
+CUST1377,Male,41,34,77.94,One year,Credit Card,Yes
+CUST1378,Female,45,35,86.26,Month-to-month,Electronic Check,No
+CUST1379,Male,25,32,29.53,Month-to-month,Bank Transfer,No
+CUST1380,Female,45,46,85.21,Month-to-month,Electronic Check,No
+CUST1381,Female,53,16,51.21,One year,Credit Card,No
+CUST1382,Female,43,68,59.9,Two year,Bank Transfer,Yes
+CUST1383,Male,25,37,105.8,Month-to-month,Electronic Check,Yes
+CUST1384,Male,67,54,20.9,Month-to-month,Electronic Check,No
+CUST1385,Female,45,14,78.84,One year,Electronic Check,Yes
+CUST1386,Male,45,55,79.87,Two year,Electronic Check,Yes
+CUST1387,Male,54,48,59.67,One year,Electronic Check,Yes
+CUST1388,Male,58,7,43.7,Two year,Bank Transfer,No
+CUST1389,Male,53,7,43.47,Month-to-month,Mailed Check,No
+CUST1390,Male,44,33,108.37,Month-to-month,Bank Transfer,Yes
+CUST1391,Male,34,23,64.2,Two year,Bank Transfer,No
+CUST1392,Female,26,19,53.09,One year,Bank Transfer,No
+CUST1393,Female,50,19,64.88,Month-to-month,Mailed Check,No
+CUST1394,Male,37,36,86.94,One year,Credit Card,Yes
+CUST1395,Female,30,29,34.58,Two year,Mailed Check,No
+CUST1396,Female,45,60,64.94,One year,Bank Transfer,No
+CUST1397,Female,65,2,78.79,One year,Electronic Check,No
+CUST1398,Female,46,1,114.86,Month-to-month,Electronic Check,No
+CUST1399,Male,30,47,45.25,One year,Bank Transfer,Yes
+CUST1400,Female,63,69,55.93,One year,Electronic Check,No
+CUST1401,Female,52,20,57.94,Two year,Bank Transfer,No
+CUST1402,Male,23,11,80.55,Two year,Electronic Check,Yes
+CUST1403,Male,35,2,55.67,Two year,Mailed Check,No
+CUST1404,Female,68,67,73.35,Month-to-month,Credit Card,Yes
+CUST1405,Female,22,12,98.18,One year,Credit Card,No
+CUST1406,Female,64,20,90.54,One year,Mailed Check,No
+CUST1407,Female,42,5,64.64,One year,Mailed Check,No
+CUST1408,Female,19,37,106.42,One year,Bank Transfer,No
+CUST1409,Female,27,38,75.81,Two year,Bank Transfer,No
+CUST1410,Male,47,9,73.99,Month-to-month,Bank Transfer,No
+CUST1411,Female,67,53,23.42,One year,Electronic Check,No
+CUST1412,Female,62,44,118.67,Month-to-month,Bank Transfer,No
+CUST1413,Male,22,24,32.3,Month-to-month,Mailed Check,No
+CUST1414,Male,50,30,43.11,One year,Credit Card,Yes
+CUST1415,Male,18,59,25.17,One year,Electronic Check,No
+CUST1416,Male,35,14,84.0,Month-to-month,Bank Transfer,No
+CUST1417,Female,49,9,42.47,Month-to-month,Electronic Check,Yes
+CUST1418,Female,64,40,38.0,One year,Electronic Check,No
+CUST1419,Female,66,66,28.86,Month-to-month,Bank Transfer,No
+CUST1420,Female,28,25,30.33,Month-to-month,Electronic Check,Yes
+CUST1421,Female,38,22,78.47,Month-to-month,Credit Card,No
+CUST1422,Female,43,4,88.82,Month-to-month,Mailed Check,No
+CUST1423,Male,42,26,59.74,Month-to-month,Mailed Check,No
+CUST1424,Female,39,58,67.99,Month-to-month,Credit Card,Yes
+CUST1425,Male,44,29,88.6,Month-to-month,Electronic Check,Yes
+CUST1426,Male,66,37,21.74,Two year,Bank Transfer,No
+CUST1427,Female,30,70,52.31,One year,Electronic Check,No
+CUST1428,Male,50,18,117.31,One year,Credit Card,No
+CUST1429,Female,51,42,78.01,Month-to-month,Electronic Check,No
+CUST1430,Male,58,41,45.42,Month-to-month,Mailed Check,Yes
+CUST1431,Female,52,38,72.17,One year,Electronic Check,No
+CUST1432,Male,18,34,54.27,Month-to-month,Credit Card,Yes
+CUST1433,Female,38,17,73.22,Month-to-month,Mailed Check,No
+CUST1434,Female,65,37,32.57,One year,Electronic Check,No
+CUST1435,Female,23,25,33.27,One year,Electronic Check,No
+CUST1436,Female,45,27,34.35,Month-to-month,Mailed Check,No
+CUST1437,Female,34,57,113.98,Month-to-month,Bank Transfer,Yes
+CUST1438,Male,22,31,93.29,One year,Mailed Check,No
+CUST1439,Male,48,6,36.24,Month-to-month,Bank Transfer,No
+CUST1440,Male,22,40,38.83,One year,Credit Card,No
+CUST1441,Female,55,12,93.08,One year,Credit Card,Yes
+CUST1442,Male,20,53,35.62,Two year,Mailed Check,No
+CUST1443,Female,40,71,43.46,Month-to-month,Mailed Check,No
+CUST1444,Female,54,10,116.33,Two year,Credit Card,Yes
+CUST1445,Male,54,45,45.53,One year,Bank Transfer,No
+CUST1446,Male,27,17,86.16,Month-to-month,Credit Card,No
+CUST1447,Female,27,26,117.86,Month-to-month,Mailed Check,No
+CUST1448,Male,36,62,57.43,One year,Credit Card,Yes
+CUST1449,Female,34,46,21.75,Month-to-month,Mailed Check,Yes
+CUST1450,Female,38,64,44.41,Month-to-month,Mailed Check,Yes
+CUST1451,Female,31,2,103.09,Month-to-month,Credit Card,No
+CUST1452,Female,26,54,106.46,Two year,Bank Transfer,No
+CUST1453,Female,63,65,96.85,One year,Electronic Check,Yes
+CUST1454,Male,18,51,31.31,One year,Credit Card,No
+CUST1455,Male,68,53,99.55,Month-to-month,Electronic Check,No
+CUST1456,Female,62,36,111.87,Month-to-month,Credit Card,Yes
+CUST1457,Female,30,26,80.06,One year,Electronic Check,No
+CUST1458,Male,21,29,114.09,Month-to-month,Bank Transfer,No
+CUST1459,Male,18,21,102.68,Month-to-month,Bank Transfer,No
+CUST1460,Female,66,11,86.7,One year,Credit Card,No
+CUST1461,Male,57,40,77.72,Two year,Mailed Check,Yes
+CUST1462,Female,49,11,54.86,One year,Electronic Check,No
+CUST1463,Male,51,36,35.93,One year,Mailed Check,No
+CUST1464,Female,45,59,80.5,Two year,Mailed Check,No
+CUST1465,Male,48,39,51.81,Month-to-month,Mailed Check,No
+CUST1466,Female,25,54,106.64,One year,Bank Transfer,No
+CUST1467,Male,56,55,119.33,Two year,Credit Card,No
+CUST1468,Male,43,24,95.24,Month-to-month,Credit Card,No
+CUST1469,Female,51,22,29.05,One year,Bank Transfer,No
+CUST1470,Male,20,69,48.87,One year,Bank Transfer,No
+CUST1471,Female,67,56,30.91,One year,Credit Card,No
+CUST1472,Male,29,33,85.05,One year,Mailed Check,No
+CUST1473,Female,18,36,96.52,Two year,Electronic Check,Yes
+CUST1474,Male,61,20,112.57,One year,Electronic Check,Yes
+CUST1475,Female,22,62,63.82,Month-to-month,Electronic Check,No
+CUST1476,Male,47,26,110.14,Two year,Mailed Check,No
+CUST1477,Female,47,66,107.79,Month-to-month,Credit Card,No
+CUST1478,Male,34,40,51.72,Month-to-month,Bank Transfer,No
+CUST1479,Female,65,17,106.89,Month-to-month,Credit Card,No
+CUST1480,Female,64,1,57.57,Month-to-month,Mailed Check,Yes
+CUST1481,Female,40,61,49.69,Month-to-month,Bank Transfer,No
+CUST1482,Male,32,43,84.91,Two year,Mailed Check,No
+CUST1483,Female,54,42,52.84,One year,Electronic Check,No
+CUST1484,Male,38,25,83.02,One year,Electronic Check,Yes
+CUST1485,Female,31,39,80.98,Month-to-month,Mailed Check,No
+CUST1486,Male,19,35,76.34,Two year,Bank Transfer,No
+CUST1487,Female,28,3,58.04,Two year,Bank Transfer,No
+CUST1488,Male,68,44,74.85,One year,Credit Card,No
+CUST1489,Male,56,51,79.65,Month-to-month,Electronic Check,No
+CUST1490,Female,55,12,74.57,Month-to-month,Credit Card,Yes
+CUST1491,Male,51,19,64.44,Month-to-month,Credit Card,No
+CUST1492,Male,55,44,21.47,Month-to-month,Mailed Check,No
+CUST1493,Female,67,59,78.71,Month-to-month,Mailed Check,No
+CUST1494,Male,51,49,36.84,Two year,Credit Card,No
+CUST1495,Male,35,61,84.26,Month-to-month,Electronic Check,No
+CUST1496,Male,47,17,95.93,Month-to-month,Mailed Check,Yes
+CUST1497,Female,32,57,70.04,Month-to-month,Credit Card,No
+CUST1498,Male,44,55,74.24,Month-to-month,Credit Card,No
+CUST1499,Female,68,47,115.15,Month-to-month,Credit Card,No
